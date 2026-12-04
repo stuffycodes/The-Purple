@@ -69,5 +69,5 @@ execute unless score .item_GAME_ROCK settings matches 0..1 run scoreboard player
 execute unless score .item_DRACONIC_ESSENCE settings matches 0..1 run scoreboard players set .item_DRACONIC_ESSENCE settings 0
 
 # save default settings
-execute unless data storage main:settings {setup:true} run data merge storage main:settings {setup:true}
 execute unless data storage main:settings {setup:true} run function main:lobby/settings/save_default
+execute unless data storage main:settings {setup:true} run data merge storage main:settings {setup:true}
