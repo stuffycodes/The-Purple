@@ -18,7 +18,6 @@
                 "minecraft:custom_data": {"id": "corrupted_leggings"},
                 "minecraft:equippable": {
                   "slot": "legs",
-                  "equip_sound": "minecraft:intentionally_empty",
                   "asset_id": "leather"
                 },
                 "minecraft:dyed_color": 11141290,

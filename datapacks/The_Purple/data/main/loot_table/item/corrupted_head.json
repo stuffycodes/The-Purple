@@ -18,7 +18,6 @@
                 "minecraft:custom_data": {"id": "corrupted_head"},
                 "minecraft:equippable": {
                   "slot": "head",
-                  "equip_sound": "minecraft:intentionally_empty",
                   "camera_overlay": "purple:misc/purple_corruption"
                 },
                 "minecraft:enchantments": {"minecraft:binding_curse": 1},

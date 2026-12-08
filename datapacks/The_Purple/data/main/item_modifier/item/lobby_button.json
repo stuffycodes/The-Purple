@@ -11,7 +11,6 @@
         "minecraft:consumable": {
           "animation": "none",
           "consume_seconds": 0.05,
-          "sound": "minecraft:intentionally_empty",
           "has_consume_particles": false
         },
         "minecraft:use_effects": {"can_sprint": true, "speed_multiplier": 1},
